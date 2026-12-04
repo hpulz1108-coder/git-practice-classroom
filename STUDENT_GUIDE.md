@@ -130,6 +130,8 @@ git switch -c hw06/学号-姓名
 
 在 `submissions/hw06/学号-姓名/` 中提交实验报告和正式的候选锁定名单，Pull Request 标题为 `HW06 多重检验 - 学号 - 姓名`。具体要求和可直接运行的 Notebook 见 [HW06 作业说明](assignments/hw06/README.md)。不要修改公共 Notebook，也不要把 `.tmp` 中的批量运行文件提交到 Git。
 
+HW07 从最新 `main` 创建 `hw07/学号-姓名` 分支，在 `submissions/hw07/学号-姓名/` 提交工作单、个人实验输出、综合说明和固定方案，PR 标题为 `HW07 朴素贝叶斯 - 学号 - 姓名`。先提交固定方案，教师释放测试标签后在同一 PR 补交 D 的评价；标签未释放时先完成开发阶段，不能自行填入测试结果。详见 [HW07 作业说明](assignments/hw07/README.md)。
+
 往次作业可以继续补交；原 Pull Request 尚未合并时，在原分支继续更新；原 Pull Request 已合并后需要补充时，从最新 `main` 新建对应作业的补充分支和 Pull Request。
 
 ## 常用排错命令

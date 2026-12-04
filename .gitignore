@@ -7,4 +7,5 @@ __pycache__/
 .ipynb_checkpoints/
 student-results/
 .tmp/
+assignments/hw07/resources/data/teacher/
 
