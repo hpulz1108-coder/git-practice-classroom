@@ -132,6 +132,8 @@ git switch -c hw06/学号-姓名
 
 HW07 从最新 `main` 创建 `hw07/学号-姓名` 分支，在 `submissions/hw07/学号-姓名/` 提交工作单、个人实验输出、综合说明和固定方案，PR 标题为 `HW07 朴素贝叶斯 - 学号 - 姓名`。先提交固定方案，教师释放测试标签后在同一 PR 补交 D 的评价；标签未释放时先完成开发阶段，不能自行填入测试结果。详见 [HW07 作业说明](assignments/hw07/README.md)。
 
+HW08 使用 `hw08/学号-姓名` 分支，在 `submissions/hw08/学号-姓名/` 提交报告、个人实验输出和固定方案，PR 标题为 `HW08 线性模型 - 学号 - 姓名`。先创建 PR 提交开发结果与固定方案，再打开个人 Notebook 的测试开关，在同一 PR 补充最终评价。详见 [HW08 作业说明](assignments/hw08/README.md)。
+
 往次作业可以继续补交；原 Pull Request 尚未合并时，在原分支继续更新；原 Pull Request 已合并后需要补充时，从最新 `main` 新建对应作业的补充分支和 Pull Request。
 
 ## 常用排错命令
