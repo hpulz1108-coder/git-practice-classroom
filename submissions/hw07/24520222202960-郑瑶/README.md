@@ -51,7 +51,7 @@
 - 选中阈值及 validation 证据：0.5；0.2、0.3、0.5、0.7、0.8 均满足 Sensitivity 要求且 Specificity=1，按并列规则选 0.5。
 - 是否合并 train 与 validation 重训：否，refit_train_plus_validation=false，保留原 72 条 train 模型；复制腰痛实验不替代主模型。
 - 固定方案生成时间（含时区）：2026-12-11T17:08:10.223508+00:00（UTC），即北京时间 2026 年 12 月 12 日 01:08:10.223508（UTC+8）；个人 JSON 与生成源文件原样一致，生成时间不等于提交时间。
-- 阶段一 Commit / PR：于2026-12-13提交；当前分支为 hw07/24520222202960-郑瑶。
+- 阶段一 Commit / PR：于2026-12-13提交；固定方案首次提交 commit：`2812828`；[阶段一 PR #77](https://github.com/hpulz1108-coder/git-practice-classroom/pull/77)；当前分支为 hw07/24520222202960-郑瑶。
 - 是否在固定前接触过测试标签或结果；如有请说明：本次已记录的学习和实验未使用 test 标签或结果；个人 Notebook 的 D 未运行，FREEZE_CONFIRMED、OPEN_LOCKED_TEST 均为 False。
 - 如有方案变更：改动、原因、时间与是否接触过 test：当前材料与固定方案一致，本次整理未修改模型或阈值，未依据 test 改动方案。
 
